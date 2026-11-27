@@ -2,16 +2,16 @@
 
 **Desarrollador Full-Stack Jr** en Cuautitlán Izcalli, México. Técnico en Programación y estudiante de Ingeniería en Sistemas Computacionales. Construyo aplicaciones web de punta a punta: interfaz, API y base de datos.
 
-🔭 Fundador de **Nexo Digital MX**, donde diseño y programo software para negocios.
-🎯 Busco mi primer rol como **desarrollador Jr** (Full-Stack, Frontend o Backend), remoto o híbrido.
-📫 [abrahamt082@gmail.com](mailto:abrahamt082@gmail.com) · [Portafolio](https://abraham-src.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311) · [CV en PDF](https://abraham-src.github.io/CV_Carlos_Torres.pdf)
+- 🔭 Fundador de **Nexo Digital MX**, donde diseño y programo software para negocios.
+- 🎯 Busco mi primer rol como **desarrollador Jr** (Full-Stack, Frontend o Backend), remoto o híbrido.
+- 📫 [abrahamt082@gmail.com](mailto:abrahamt082@gmail.com) · [Portafolio](https://abraham-src.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311) · [CV en PDF](https://abraham-src.github.io/CV_Carlos_Torres.pdf)
 
 ## Stack
 
-**Frontend:** TypeScript · JavaScript · React · Next.js · Tailwind CSS · TanStack Query · Zustand
-**Backend:** Node.js · Fastify · APIs REST · WebSockets · Prisma · JWT · Zod
-**Datos:** PostgreSQL (Supabase) · SQL Server · MySQL
-**Herramientas:** Git · Docker · Playwright · ESLint
+- **Frontend:** TypeScript · JavaScript · React · Next.js · Tailwind CSS · TanStack Query · Zustand
+- **Backend:** Node.js · Fastify · APIs REST · WebSockets · Prisma · JWT · Zod
+- **Datos:** PostgreSQL (Supabase) · SQL Server · MySQL
+- **Herramientas:** Git · Docker · Playwright · ESLint
 
 ## Proyectos destacados
 
