@@ -2,9 +2,9 @@
 
 **Desarrollador Full-Stack Jr** en Cuautitlán Izcalli, México. Técnico en Programación y estudiante de Ingeniería en Sistemas Computacionales. Construyo aplicaciones web de punta a punta: interfaz, API y base de datos.
 
-- 🔭 Fundador de **[Arkhé](https://github.com/abraham-src/arkhe)**: software, automatización e inteligencia artificial para empresas de todos los sectores (antes Nexo Digital MX).
-- 🎯 Busco mi primer rol como **desarrollador Jr** (Full-Stack, Frontend o Backend), remoto o híbrido.
-- 📫 [abrahamt082@gmail.com](mailto:abrahamt082@gmail.com) · [Portafolio](https://abraham-src.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311) · [CV en PDF](https://abraham-src.github.io/CV_Carlos_Torres.pdf)
+-  Fundador de **[Arkhé](https://github.com/abraham-src/arkhe)**: software, automatización e inteligencia artificial para empresas de todos los sectores (antes Nexo Digital MX).
+-  Busco mi primer rol como **desarrollador Jr** (Full-Stack, Frontend o Backend), remoto o híbrido.
+- [abrahamt082@gmail.com](mailto:abrahamt082@gmail.com) · [Portafolio](https://abraham-src.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-abraham-torres-alvarez-292b0b311) · [CV en PDF](https://abraham-src.github.io/CV_Carlos_Torres.pdf)
 
 ## Stack
 
