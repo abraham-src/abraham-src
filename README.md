@@ -1,4 +1,4 @@
-# Hola, soy Carlos Torres 👋
+# Hola, soy Abraham Torres 
 
 **Desarrollador Full-Stack Jr** en Cuautitlán Izcalli, México. Técnico en Programación y estudiante de Ingeniería en Sistemas Computacionales. Construyo aplicaciones web de punta a punta: interfaz, API y base de datos.
 
